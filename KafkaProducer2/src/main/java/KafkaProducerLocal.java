@@ -6,8 +6,8 @@ import java.time.Instant;
 import java.util.*;
 
 public class KafkaProducerLocal {
-    private static final String API_KEY = "b673b0007b9e4d8295f81b8c51bf02d0";
-    //private static final String API_KEY ="4fe8f85aff0a4fcc8cac0c950feffe5e";
+    //private static final String API_KEY = "b673b0007b9e4d8295f81b8c51bf02d0";
+    private static final String API_KEY ="4fe8f85aff0a4fcc8cac0c950feffe5e";
     private static final Random random = new Random();
     private static KafkaProducer<String, String> producer;
     private static String topicName;
@@ -17,7 +17,7 @@ public class KafkaProducerLocal {
 
         // Configuración del productor para Kafka
         Properties properties = new Properties();
-        properties.put("bootstrap.servers", "lw01.ddns.net:9092");
+        properties.put("bootstrap.servers", "localhost:9092");
         properties.put(ProducerConfig.KEY_SERIALIZER_CLASS_CONFIG, "org.apache.kafka.common.serialization.StringSerializer");
         properties.put(ProducerConfig.VALUE_SERIALIZER_CLASS_CONFIG, "org.apache.kafka.common.serialization.StringSerializer");
 
